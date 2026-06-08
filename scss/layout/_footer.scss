@@ -1,0 +1,146 @@
+/* ====================================================
+   ARCHIVO: _footer.scss 
+   UBICACIÓN: scss/layout/
+   PROPÓSITO: Pie de página con estética Apple-Industrial
+   ==================================================== */
+
+.apple-footer {
+    background-color: #161617 ; // Forzamos el gris oscuro de fondo
+    color: $grey-mid ;
+    padding: 60px 0 30px ;
+    border-top: 1px solid $apple-divider;
+    width: 100% ;
+    display: block ;
+    font-family: $font-main ;
+
+    // Contenedor principal de centrado
+    .footer-container {
+        max-width: 980px ; 
+        margin: 0 auto ;
+        padding: 0 22px ;
+        width: 100% ;
+        display: block;
+    }
+
+    // Estructura de 3 columnas limpias
+    .footer-grid {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr ; 
+        gap: 40px ;
+        align-items: start ;
+
+        @media (max-width: 767px) {
+            grid-template-columns: 1fr ;
+            gap: 30px ;
+        }
+    }
+
+    // --- COLUMNA 1: LOGO Y ESPECIFICACIONES ---
+    .footer-brand {
+        display: flex ;
+        flex-direction: column ;
+        align-items: flex-start ;
+
+        .footer-logo-main {
+            font-family: $font-industrial ; 
+            font-size: 1.8rem ;
+            font-weight: 900 ;
+            text-transform: uppercase ;
+            color: $off-white ; 
+            letter-spacing: 0.1rem ;
+            line-height: 1 ;
+            margin-bottom: 0.4rem ;
+        }
+
+        .footer-logo-tagline {
+            font-family: $font-main ; 
+            font-size: 0.7rem ;
+            letter-spacing: 0.2rem ; 
+            color: $rust-accent ; 
+            font-weight: 700 ;
+            text-transform: uppercase ;
+            line-height: 1.3 ;
+        }
+    }
+
+    // --- COLUMNAS 2 Y 3: LISTAS DE ENLACES ---
+    .directory-column {
+        display: flex;
+        flex-direction: column ;
+        align-items: flex-start ;
+        text-align: left ;
+
+        .directory-title {
+            color: $off-white; 
+            font-size: 12px ;
+            font-weight: 600 ;
+            margin-bottom: 15px ;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            display: block;
+        }
+
+        // Anidamiento súper fuerte para anular los estilos globales de Bootstrap
+        ul.directory-list {
+            list-style: none ;
+            padding: 0 ;
+            margin: 0 ;
+            display: flex ;
+            flex-direction: column ; // Obliga a los links a ir hacia abajo uno por uno
+            align-items: flex-start ;
+            gap: 12px ; // Margen interno entre filas
+
+            li {
+                list-style: none ;
+                padding: 0 ;
+                margin: 0 ;
+                display: block ;
+                width: auto ;
+            }
+
+            a {
+                color: $grey-mid ; 
+                text-decoration: none ; // Chau subrayado por defecto
+                font-family: $font-main ;
+                font-size: 12px ;
+                display: inline-block ;
+                padding: 0 ;
+                background: none ;
+                @include transition-smooth; 
+
+                &:hover {
+                    color: $off-white ; // Iluminación limpia al pasar el cursor
+                    text-decoration: none ;
+                }
+            }
+        }
+    }
+
+    // --- BLOQUE INFERIOR (COPYRIGHT) ---
+    .footer-bottom {
+        margin-top: 50px ;
+        padding-top: 20px ;
+        border-top: 1px solid $apple-divider ; 
+        display: block ;
+        width: 100% ;
+
+        .footer-legal {
+            display: flex ;
+            justify-content: space-between ;
+            font-size: 11px ;
+            color: #6e6e73 ;
+            font-family: $font-main ; 
+            width: 100% ;
+
+            @media (max-width: 480px) {
+                flex-direction: column ;
+                gap: 10px ;
+                text-align: center;
+            }
+
+            span {
+                display: inline-block ;
+            }
+        }
+    }
+}

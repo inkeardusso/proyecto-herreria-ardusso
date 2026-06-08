@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Herrería Ardusso | Forja y Diseño Profesional en Colonia</title>
+    <meta name="description" content="Desde 1997 fusionando la fuerza del metal con la estética moderna. Herrería de obra, estructuras industriales, portones y diseños a medida en Uruguay.">
+    <meta name="keywords" content="herreria, forja, uruguay, colonia, portones, rejas, estructuras metalicas, diseño industrial">
+    <meta name="robots" content="index, follow">
+
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Herrería Ardusso | Forja y Diseño Profesional">
+    <meta property="og:description" content="Estructuras sólidas, acabados de precisión y tradición familiar en Colonia, Uruguay.">
+    <meta property="og:image" content="img/hero1.jpg">
+    <meta property="og:url" content="https://www.herreriaardusso.com">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Inter:wght@400;700&family=Krub:wght@400;600&display=swap" rel="stylesheet">
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/dist/css/styles.css" rel="stylesheet" ...>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <!-- Hoja de estilos de Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Tu hoja de estilos unificada de SASS -->
+    <link rel="stylesheet" href="./css/main.css">
+
+
+</head>
+
+<body>
+
+    <!-- 1. HEADER-->
+     
+     
+   <header class="main-interface">
+    <div class="header-industrial">
+        <div class="header__container">
+            <div class="header__branding">
+                <h1 class="logo-main">HERRERÍA ARDUSSO</h1>
+                <p class="logo-tagline">DESDE 1997</p>
+            </div>
+            
+            <div class="header__info-right">
+                <div class="info-item">
+                    <span class="info-label">Dirección:</span>
+                    <span class="info-text">RUTA 21 KM 178</span>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Teléfono:</span>
+                    <a href="tel:099520393" class="info-text">099 520 393</a>
+                </div>
+                <div class="info-item">
+                    <span class="info-label">Gmail:</span>
+                    <a href="mailto:herreria.ardusso@gmail.com" class="info-text">herreria.ardusso@gmail.com</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+   <!-- NAV BAR -->
+
+    <nav class="nav-bar-industrial">
+        <div class="nav__container">
+            <ul class="nav__list">
+                <li><a href="index.html" class="nav__btn">Inicio</a></li>
+                <li><a href="proyectos.html" class="nav__btn">Proyectos</a></li>
+                <li><a href="historia.html" class="nav__btn">Historia</a></li>
+                <li><a href="consultar.html" class="nav__btn">Consultar</a></li>
+                <li><a href="contacto.html" class="nav__btn">Contacto</a></li>
+                <li><a href="sucursal.html" class="nav__btn">Sucursal</a></li>
+            </ul>
+        </div>
+    </nav>
+</header>
+
+    <!-- 2. CONTENIDO PRINCIPAL EN ARQUITECTURA SEMÁNTICA -->
+    <main>
+        <section class="consultar-section">
+
+            <!-- Bloque de Preguntas Frecuentes (FAQ) -->
+            <div class="faq-container">
+                <h1 class="faq-container__title">Preguntas Frecuentes</h1>
+
+
+
+                <!-- Item 1 -->
+                <article class="faq-item">
+                    <div class="faq-item__question">
+                        ¿Realizan presupuestos sin cargo?
+                        <span>+</span>
+                    </div>
+                    <p class="faq-item__answer">
+                        Sí, realizamos visitas técnicas y presupuestos detallados sin costo dentro de la zona. Para proyectos especiales fuera de la ciudad, coordinamos una consultoría inicial.
+                    </p>
+                </article>
+
+                <!-- Item 2 -->
+                <article class="faq-item">
+                    <div class="faq-item__question">
+                        ¿Qué materiales utilizan en sus obras?
+                        <span>+</span>
+                    </div>
+                    <p class="faq-item__answer">
+                        Trabajamos con acero de alta calidad, hierro forjado y combinaciones con madera o vidrio, aplicando acabados industriales resistentes a la corrosión.
+                    </p>
+                </article>
+
+                <!-- Item 3 -->
+                <article class="faq-item">
+                    <div class="faq-item__question">
+                        ¿Cuál es el tiempo estimado de entrega?
+                        <span>+</span>
+                    </div>
+                    <p class="faq-item__answer">
+                        Dependiendo de la complejidad del diseño, los trabajos suelen entregarse entre 15 y 30 días hábiles una vez aprobado el proyecto y realizado el depósito inicial.
+                    </p>
+                </article>
+            </div>
+
+            <!-- Bloque del Formulario de Presupuesto -->
+            <form class="presupuesto-form" action="#" method="POST">
+                <div class="presupuesto-form__header">
+                    <h2>Solicitá tu Presupuesto</h2>
+                    <p>Completá el formulario y nos pondremos en contacto con usted.</p>
+                </div>
+
+                <div class="form-group">
+                    <label for="nombre">Nombre Completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="correo@ejemplo.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="proyecto">Tipo de Proyecto</label>
+                    <input type="text" id="proyecto" name="proyecto" placeholder="Ej: Portón industrial, Escalera, Estantería">
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Detalles del trabajo</label>
+                    <textarea id="mensaje" name="mensaje" placeholder="Describí brevemente lo que necesitás..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-submit">Enviar Consulta</button>
+            </form>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+
+    <footer class="apple-footer">
+        <div class="footer-container">
+            <div class="footer-grid">
+                
+                <div class="footer-brand">
+                    <h2 class="footer-logo-main">HERRERÍA ARDUSSO</h2>
+                    <p class="footer-logo-tagline">FORJA Y DISEÑO PROFESIONAL</p>
+                </div>
+
+                <div class="directory-column">
+                    <h3 class="directory-title">Navegación</h3>
+                    <ul class="directory-list">
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="proyectos.html">Proyectos</a></li>
+                        <li><a href="historia.html">Historia</a></li>
+                        <li><a href="consultar.html">Consultar</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="directory-column">
+                    <h3 class="directory-title">Contacto</h3>
+                    <ul class="directory-list">
+                        <li><a href="mailto:herreria.ardusso@gmail.com" target="_blank">Email</a></li>                  
+                        <li><a href="https://instagram.com/francoardusso/" target="_blank" rel="noopener">Instagram</a></li>
+                        <li><a href="https://facebook.com/franco.ardusso" target="_blank" rel="noopener">Facebook</a></li>
+                        <li><a href="https://maps.app.goo.gl/wvuR5XsS8cdBTqMX7" target="_blank" rel="noopener">Google Maps</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <section class="footer-bottom">
+                <div class="footer-legal">
+                    <span class="legal-copyright">© 2026 Herrería Ardusso. Todos los derechos reservados.</span>
+                    <div class="legal-country">Uruguay</div>
+                </div>
+            </section>
+        </div>
+    </footer>
+
+</body>
+</html>

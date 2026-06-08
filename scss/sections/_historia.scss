@@ -1,0 +1,121 @@
+/* ====================================================
+   ARCHIVO: _historia.scss
+   UBICACIÓN: scss/sections/
+   PROPÓSITO: Secciones Historia 
+   ==================================================== */
+
+
+   /* --- CABECERA DE SECCIÓN (Agregá esto arriba de todo en _historia.scss) --- */
+ /* ====================================================
+   ARCHIVO: _historia.scss
+   ==================================================== */
+
+.about {
+    // 1. Convertimos el contenedor padre en columna para apilar el header arriba
+    display: flex;
+    flex-direction: column;
+    max-width: 1200px;
+    margin: 0 auto;
+    margin-top: 40px;
+    padding: 0 20px;
+    margin-bottom: 40px;
+
+    // 2. Modificamos el header para que se alinee con el resto
+    .section-header {
+        width: 100%;
+        margin-bottom: 60px; // Espacio entre el título y la imagen
+        text-align: left;    // O 'center' si preferís que el título esté al medio
+
+        .section-label {
+            display: block;
+            font-family: $font-main;
+            font-size: 0.8rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: $rust-accent;
+            margin-bottom: 10px;
+        }
+
+        .section-title {
+            font-family: $font-accent;
+            font-size: 3rem; 
+            text-transform: uppercase;
+            color: $off-white;
+            margin: 0;
+        }
+    }
+
+    // 3. El layout (imagen + texto) se mantiene abajo del header
+    &__layout {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 80px;
+        align-items: start;
+
+        @media (max-width: 992px) {
+            grid-template-columns: 1fr;
+        }
+    }
+
+   &__image-col {
+        position: sticky;
+        top: 120px;
+
+        @media (max-width: 992px) {
+            position: relative;
+            top: 0;
+        }
+
+        .about__img {
+            width: 100%;
+            filter: grayscale(100%) contrast(1.1);
+            @include transition-smooth;
+
+            &:hover {
+                filter: grayscale(0%) contrast(1);         
+            }
+        }
+
+        .about__caption {
+            font-family: $font-main;
+            font-size: 0.75rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-top: 15px;
+            color: $grey-mid;
+        }
+    }
+    
+    &__content-col {
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+
+        .about-card {
+            &__title {
+                font-family: $font-accent;
+                font-size: 2rem;
+                text-transform: uppercase;
+                color: $rust-accent;
+                margin-bottom: 20px;
+                display: flex;
+                align-items: center;
+                gap: 15px;
+
+                &::before {
+                    content: "";
+                    width: 40px;
+                    height: 1px;
+                    background-color: $rust-accent;
+                }
+            }
+
+            &__body p {
+                font-family: $font-main;
+                font-size: 1rem;
+                line-height: 1.8;
+                color: $off-white;
+            }
+        }
+    }
+}

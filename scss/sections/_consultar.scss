@@ -1,0 +1,149 @@
+/* ====================================================
+   ARCHIVO: _consultar.scss
+   UBICACIÓN: scss/sections/
+   PROPÓSITO: FAQ y Formulario con estética minimalista de Contacto
+   ==================================================== */
+
+.consultar-section {
+    padding: 8rem 2rem;
+    background-color: $brick-background; // Cambiado para igualar a Contacto
+    color: $off-white;
+
+    .faq-container {
+        max-width: 900px; // Un poco más amplio para elegancia
+        margin: 0 auto 6rem;
+
+        &__title {
+            font-family: $font-accent;
+            font-size: clamp(2.5rem, 6vw, 4rem);
+            color: $off-white;
+            text-transform: uppercase;
+            line-height: 0.9;
+            letter-spacing: -2px;
+            font-weight: 800;
+        }
+
+        .faq-item {
+            border-bottom: 1px solid $apple-divider;
+            padding: 2rem 0;
+
+            &__question {
+
+
+                font-size: 1.2rem;
+                margin-bottom: 0.5rem;
+                font-family: $font-main;
+                font-weight: 50;
+                font-size: 1.2rem;
+                color: $rust-accent;
+                letter-spacing: 1px;
+                text-transform: uppercase;
+                cursor: pointer;
+                display: flex;
+                justify-content: space-between;
+                @include transition-smooth;
+
+                &:hover {
+                    color: $off-white;
+                }
+            }
+
+            &__answer {
+                margin-top: 1.5rem;
+                color: $grey-mid;
+                font-size: 1rem;
+                line-height: 1.8;
+                max-width: 80% ;
+            }
+        }
+    }
+
+    .presupuesto-form {
+        max-width: 900px;
+        margin: 0 auto;
+        background: transparent; // Eliminamos el bloque grisáceo
+        padding: 0; // Sin padding interno para que fluya con el fondo
+        border: none; // Sin bordes de contenedor
+
+        &__header {
+            text-align: left;
+            margin-bottom: 4rem;
+            
+            h2 {
+                font-family: $font-accent;
+                font-size: clamp(2.5rem, 6vw, 4rem);
+                color: $off-white;
+                text-transform: uppercase;
+                line-height: 0.9;
+                letter-spacing: -2px;
+                font-weight: 800;
+
+            }
+            p {
+                color: $rust-accent;
+                font-family: $font-main;
+                text-transform: uppercase;
+                letter-spacing: 2px;
+                font-size: 0.8rem;
+            }
+        }
+
+        .form-group {
+            margin-bottom: 2.5rem;
+            position: relative;
+
+            label {
+                font-family: $font-accent;
+                font-size: 1rem;
+                color: $off-white;
+                text-transform: uppercase;
+                margin-bottom: 0.5rem;
+            }
+
+            input, textarea {
+                width: 100%;
+                background: transparent;
+                border: none;
+                border-bottom: 1px solid $apple-divider; // Estilo línea de contacto
+                padding: 1rem 0;
+                color: $off-white;
+                font-family: $font-main;
+                font-size: 1.1rem;
+                @include transition-smooth;
+
+                &:focus {
+                    outline: none;
+                    border-bottom-color: $rust-accent;
+                }
+
+                &::placeholder {
+                    color: $grey-mid;
+                }
+            }
+
+            textarea {
+                min-height: 80px;
+            }
+        }
+
+        .btn-submit {
+            align-self: flex-start;
+            width: auto; // No ocupa todo el ancho, más elegante
+            background: transparent;
+            border: 1px solid $off-white;
+            color: $off-white;
+            padding: 1rem 4rem;
+            font-family: $font-industrial;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            cursor: pointer;
+            @include transition-smooth;
+
+            &:hover {
+                background: $off-white;
+                color: $iron-black;
+                transform: none;
+            }
+        }
+    }
+}

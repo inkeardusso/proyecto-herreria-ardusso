@@ -1,0 +1,62 @@
+/* ====================================================
+   ARCHIVO: _header.scss (Corregido)
+   ==================================================== */
+.header-industrial {
+    background-color: $iron-black; 
+    padding: 1.5rem 5%;
+    border-bottom: 1px solid $apple-divider;
+
+    .header__container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .logo-main {
+        font-family: $font-industrial; // 'Agdasima'
+        font-size: 1.8rem;
+        font-weight: 900;
+        text-transform: uppercase;
+        color: $off-white;
+        letter-spacing: 0.1rem;
+        line-height: 1;
+    }
+
+    .logo-tagline {
+        font-family: $font-main; // 'Inter'
+        font-size: 0.7rem;
+        letter-spacing: 0.3rem;
+        color: $rust-accent; 
+        margin-top: 0.3rem;
+        font-weight: 700;
+    }
+
+    .header__info-right {
+        text-align: left;
+        font-family: $font-main;
+        font-size: 0.75rem;
+
+
+
+        .info-label {
+            color: $grey-mid;
+            text-transform: uppercase;
+            font-weight: 700;
+            margin-right: 0.4rem;
+        }
+
+        .info-text {
+            color: $off-white;
+            text-decoration: none;
+            @include transition-smooth;
+
+            &:hover {
+                color: $rust-accent;
+            }
+        }
+    } // <--  SE CIERRA .header__info-right
+} // <--  SE CIERRA .header-industrial
+
+

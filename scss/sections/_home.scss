@@ -1,0 +1,467 @@
+// ==========================================
+// ESTILOS ESPECÍFICOS DE  HOME (INDEX)
+// ==========================================
+
+// --- SECCIÓN HERO (Carrusel de Bienvenida) ---
+
+.hero {
+    position: relative;
+    width: 100%;
+    height: 80vh;
+    overflow: hidden;
+    background-color: $brick-background;
+
+    // --- Carrusel ---
+    .carousel {
+        &__slide {
+                position:absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                background-size: cover;
+                background-position: center;
+                background-repeat: no-repeat;
+                opacity: 0;
+                transition: opacity 0.8s ease-in-out;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                z-index: 1;
+
+                &::before {
+                    content: '';
+                    position: absolute;
+                    top: 0;   
+                    left: 0;  
+                    width: 100%;
+                    height: 100%;
+                    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5));
+                    z-index: 1;                            
+    }
+}
+}
+    &__info {
+        position: relative;
+        z-index: 3;
+        text-align: left;
+        color: $off-white;
+        max-width: 800px;
+        padding: 0 20px;
+    }
+
+    &__title {
+        display: block;
+        font-size: rem;
+        font-weight: 700;
+        letter-spacing: 4px;
+        color: $off-white;
+        font-family: $font-accent; 
+        text-transform: uppercase;
+
+        .title--large {
+            display: block;
+            font-size: 5rem;
+            font-weight: 700;
+        }
+        
+        .title--small {
+            display: block;
+            font-size: 2rem;
+            font-weight: 400;
+            margin-top: 10px;
+        }
+    }
+
+    &__text {
+        font-family: $font-main;
+        font-size: 1.2rem;
+        color: $grey-mid;
+        
+        margin-bottom: 30px;
+        font-weight: 300;
+    }
+
+    .btn {
+           align-self: flex-start;
+            width: auto; // No ocupa todo el ancho, más elegante
+            background: transparent;
+            border: 1px solid $off-white;
+            color: $off-white;
+            padding: 1rem 4rem;
+            font-family: $font-industrial;
+            font-size: 1.2rem;
+            text-transform: uppercase;
+            cursor: pointer;
+            @include transition-smooth;
+
+            &:hover {
+                background: $off-white;
+                color: $iron-black;
+                transform: none;
+                }
+        }
+    }
+
+// --- SECCIÓN BIENVENIDA (CENTRADA Y FORZADA) ---
+.home-intro {
+    background-color: $brick-background;
+    padding: 80px 0;
+    width: 100%;
+    display: flex;
+    flex-direction: flex-start;
+    justify-content: flex-start;
+    max-width: 800px;
+    align-self: center;
+    margin-left: auto;
+    display: inline-flex  ;
+    flex-direction: column;
+    align-items: left; 
+    justify-content: left;
+    align-self: left;
+
+    .container {
+        width: 100%;          
+        max-width: 800px;    
+        margin: 0 auto;    
+        text-align: left;  
+        align-self: left;
+        align-items: left;
+        display: inline-flex;
+        
+    }
+
+    .section-label, 
+    .section-title, 
+    .section-lead {
+        display: block;
+         margin-left: 20%;
+        margin-right: auto ;
+        text-align: left ;
+        display: inline-flex;
+    }
+
+ 
+
+    .section-label {
+        text-align: end;
+        font-family: $font-main, serif;
+        font-size: 0.8rem;
+        text-transform: uppercase;
+        letter-spacing: 3px;
+        color: $rust-accent;
+        margin-bottom: 10px;
+        margin-left: 13%;
+        align-items: left;
+        text-align: left;
+
+
+    }
+
+    .section-title {
+        text-align: left;
+        font-family: $font-accent, serif;
+        text-transform: uppercase;
+        font-size: 5rem;
+        font-weight: 700;
+        color: $off-white;
+        margin-bottom: 20px;
+        margin-left: 13%;
+        align-items: left;
+
+    }
+
+    .section-lead {
+        max-width: 700px; 
+        text-align: left;
+        font-family: $font-main;
+        font-size: 1.25rem;
+        line-height: 1.6;
+        color: $off-white;
+        margin-bottom: 30px;
+        margin-left: 13%;
+    }
+}
+
+            
+
+ .btn--primary {
+        margin-left: 13%; 
+        margin-right: auto ;
+        margin-top: auto; 
+        display: flex;
+        align-items: flex-start; 
+        justify-content: flex-start;
+        width: 400px;
+        background: transparent;
+        border: 1px solid $off-white;
+        color: $off-white;
+        padding: 1rem 4rem;
+        font-family: $font-industrial;
+        font-size: 1.2rem;
+        text-transform: uppercase;
+        cursor: pointer;
+        @include transition-smooth;
+
+        &:hover {
+            background: $off-white;
+            color: $iron-black;
+            transform: none;
+            }
+                }
+
+
+// --- SECCIÓN CLIENTES  ---
+
+.clients-section, .team {
+        text-align: left; // Aseguramos que todas las secciones sigan la misma regla
+         }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 5%; }
+
+        .clients-section {
+            background-color: $brick-background;
+            padding: 60px 0;
+            text-align: left;
+            border-top: 1px solid $brick-background;
+            overflow: hidden;
+
+
+
+            .section-header {
+                max-width: 1200px;
+                margin: 0 auto 60px;
+                font-family: $font-main;
+                margin-bottom: 40px;
+
+                }
+        
+        .section-label {
+            color: $rust-accent; 
+            display: block;
+            margin-left: 0;
+            padding-left: 0;
+            text-align: left;
+            text-transform: uppercase;
+            font-family: $font-main, sans-serif;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+            margin-top: 1rem;
+            letter-spacing: 3px;
+            margin-bottom: 1rem;
+        }
+
+
+
+
+        .portfolio__heading {
+        margin-top: 1rem;
+        font-size: 2rem;
+        font-family: $font-accent;
+        text-transform: uppercase;
+        line-height: 1.2;
+        }
+
+    
+
+        .clients-viewport {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+        }
+
+        .clients-track {
+            display: flex;
+            gap: 50px;
+            border-radius: 40px;
+            width: max-content;
+            animation: scrollClientes 25s linear infinite;
+        }
+
+        .client-card {
+            font-family: $font-industrial;
+            font-size: 1.3rem;
+            font-weight: 600;
+            color: $off-white;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            white-space: nowrap;
+            padding: 10px 20px;
+            background: $rust-accent;
+            border: 1px solid $iron-black;
+            border-radius: 40px;
+        }
+}
+
+// Animación infinita para la marquesina de marcas aliadas
+@keyframes scrollClientes {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(-50%); }
+}
+
+
+
+
+
+// ---  SECCIÓN EQUIPO ---
+
+.team {
+    padding: 100px 5%;
+    background-color: $brick-background;
+    
+    .section-header {
+        max-width: 1200px;
+        margin: 0 auto 60px;
+        
+        .section-label {
+            color: $rust-accent; 
+            text-transform: uppercase;
+            font-family: $font-main, sans-serif;
+             font-size: 0.8rem;
+            margin-bottom: 1rem;
+            margin-top: 1rem;
+            letter-spacing: 3px;
+            display: block;
+            margin-bottom: 1rem;
+        }
+
+        .section-title {
+            font-family: $font-accent;
+            font-size: 2rem;
+            color: $off-white;
+            text-transform: uppercase;
+            letter-spacing: -2px;
+            font-weight: 800;
+            margin-top: 1rem;
+            line-height: 1.2;
+        }
+    }
+
+    &__grid {
+        display: flex;
+        justify-content: center;
+        gap: 40px;
+        flex-wrap: wrap;
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .team-card {
+        flex: 1;
+        min-width: 300px;
+        max-width: 450px;
+        background-color: $off-white;
+        border-radius: 4px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        @include transition-smooth;
+
+         &__img-wrap { 
+        width: 100%;
+        aspect-ratio: 4 / 5; 
+        overflow: hidden;
+        background-color: $grey-mid; // Color de fondo por si la imagen tarda
+         }
+         
+        &:hover {
+            transform: translateY(-10px); // Mueve la tarjeta hacia arriba
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2); // Añade una sombra suave para dar profundidad
+        }
+      
+
+        .team-card__img {
+                transition: filter 0.5s ease, transform 0.5s ease; // Suaviza el cambio
+                filter: grayscale(0%); // Estado normal (color)
+        }
+
+        &:hover .team-card__img {
+            filter: grayscale(100%); // Se pone en blanco y negro
+            transform: scale(1.05);  // Hace un pequeño zoom a la imagen
+        }
+
+        &__info {
+            padding: 30px;
+        }
+
+        &__name {
+            font-family: $font-accent;
+            font-size: 1.5rem;
+            text-transform: uppercase;
+            color: $brick-background;
+            font-weight: 900;
+            margin-bottom: 10px;
+        }
+
+        &__role {
+            font-family: $font-main;
+            font-size: 0.9rem;
+            font-weight: 550;
+            color: $rust-accent;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        &__bio {
+            font-family: $font-main;
+            font-size: 1rem;
+            line-height: 1.5;
+            color: $iron-black;
+        }
+        
+    }
+}
+
+
+// ==========================================
+// RESPONSIVE DESIGN - MOBILE FIRST
+// ==========================================
+
+// 1. Base para móviles (estilos que ya están arriba, pero asegurando esto):
+.hero {
+    height: 60vh; // Menor altura en móviles para mejor UX
+    &__info { padding: 0 15px; }
+    .title--large { font-size: 2.5rem !important; }
+}
+
+// Cambia esto en el bloque de Mobile First (fuera de media queries):
+.home-intro {
+    padding: 40px 20px;
+    text-align: center; // Centrado solo en móviles
+    
+    .section-title { font-size: 2rem !important; }
+    .section-lead { font-size: 1rem !important; }
+}
+
+.team {
+    padding: 50px 20px;
+    &__grid { gap: 20px; }
+    .team-card { min-width: 100%; } // Tarjetas ocupan el ancho total
+}
+
+// 2. Ajustes para tablets y escritorios (min-width: 768px)
+@media (min-width: 768px) {
+    .hero {
+        height: 80vh;
+        .title--large { font-size: 5rem !important; }
+    }
+
+   
+
+    .team {
+        padding: 100px 5%;
+        .team-card { min-width: 300px; } // Recuperan su tamaño flexible
+    }
+}
+
+// 3. Ajuste específico para pantallas muy grandes (opcional)
+@media (min-width: 1200px) {
+    .home-intro {
+        // Aquí puedes ajustar el margen izquierdo si quieres que el texto 
+        // esté alineado con el logo o menú en pantallas muy anchas
+        margin-left: 0; 
+    }
+}

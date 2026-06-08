@@ -1,0 +1,26 @@
+/* ====================================================
+   _reset.scss | Ubicación: scss/base/
+   ==================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: $font-main; // Usamos la variable de SASS
+    background-color: $brick-background;
+    color: $off-white;
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}

@@ -1,0 +1,30 @@
+/* ====================================================\
+   main.scss | Director de Orquesta
+   ==================================================== */
+
+// 1. Buscamos las variables en la carpeta 'abstracts'
+@import './abstracts/variables';
+
+// 2. Buscamos el reset en la carpeta 'base'
+@import './base/reset';
+
+// 3. Componentes de Estructura / Layout
+@import './layout/header'; 
+@import './layout/footer';    
+@import './layout/navbar';
+
+
+// 4. Componentes y Secciones del sitio
+@import './components/hero';
+@import './sections/proyectos';
+@import './sections/consultar';
+@import './sections/contacto';
+@import './sections/sucursal';
+@import './sections/historia';
+@import "./sections/proyecto1";
+@import "./sections/proyecto2";
+@import "./sections/proyecto3";
+@import "./sections/proyecto4";
+@import "./sections/proyecto5";
+
+@import "./sections/home";

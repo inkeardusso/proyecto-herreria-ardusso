@@ -1,0 +1,72 @@
+//    BARRA DE NAVEGACIÓN - REFORZADA (OPCIÓN B)
+
+nav.nav-bar-industrial {
+    background-color: #161617 !important; /* Forzamos color industrial oscuro */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 0.8rem 0;
+    width: 100%;
+    display: block ;
+
+    .nav__container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 0 2rem;
+        display: block ;
+    }
+
+    /* Forzamos que la lista rompa el formato vertical de los 90s */
+    ul.nav__list {
+        display: flex ;
+        flex-direction: row ; 
+        justify-content: center ;
+        align-items: center ;
+        gap: 3.5rem ; /* Espacio entre botones */
+        list-style: none ;
+        list-style-type: none ;
+        margin: 0 ;
+        padding: 0 ;
+
+        /* Forzamos que cada elemento de la lista se comporte en línea */
+        li {
+            display: inline-block ;
+            list-style: none ;
+            list-style-type: none ;
+            margin: 0 ;
+            padding: 0 ;
+            background: none ; 
+        }
+    }
+
+    /* Estilos de los botones tipo cápsula minimalista */
+    .nav__btn {
+        color: $grey-mid ;
+        text-decoration: none ; 
+        font-family: $font-industrial, sans-serif ;
+        font-size: 0.85rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 1.5px;
+        padding: 0.5rem 1rem;
+        border-radius: 980px; 
+        display: inline-block ;
+        transition: all 0.3s ease;
+
+        &:hover {
+            color: $off-white ;
+            background-color: $rust-accent;
+            text-decoration: none ;
+        }
+    }
+
+    /* En caso de pantallas chicas, permitimos que se acomode en bloque */
+    @media (max-width: 768px) {
+        ul.nav__list {
+            gap: 1rem ;
+            flex-wrap: wrap ;
+        }
+        .nav__btn {
+            font-size: 0.75rem;
+            padding: 0.4rem 0.8rem;
+        }
+    }
+}

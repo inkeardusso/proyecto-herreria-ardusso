@@ -1,0 +1,160 @@
+@charset "UTF-8";
+/* ====================================================
+   ARCHIVO: _historia.scss
+   UBICACIÓN: scss/sections/
+   PROPÓSITO: Secciones Equipo (04) e Historia (05)
+   ==================================================== */
+/* ====================================================
+   _variables.scss 
+   ==================================================== */
+.team, .about {
+  padding: 100px 5%;
+  background-color: rgb(26, 26, 27);
+}
+.team .section-header, .about .section-header {
+  max-width: 1200px;
+  margin: 0 auto 60px;
+}
+.team .section-header .section-label, .about .section-header .section-label {
+  color: rgb(165, 75, 36);
+  font-family: "Inter", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  display: block;
+  margin-bottom: 10px;
+}
+.team .section-header .section-title, .about .section-header .section-title {
+  font-family: "Syne", sans-serif;
+  font-size: clamp(2.5rem, 6vw, 4rem);
+  color: rgb(255, 255, 255);
+  text-transform: uppercase;
+  line-height: 0.9;
+  letter-spacing: -2px;
+  font-weight: 800;
+}
+
+.team__grid {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.team .team-card {
+  flex: 1;
+  min-width: 300px;
+  max-width: 450px;
+  background-color: rgb(255, 255, 255);
+  border-radius: 4px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+.team .team-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+}
+.team .team-card__img-wrap {
+  width: 100%;
+  aspect-ratio: 4/5;
+  background-color: rgb(136, 136, 136);
+  position: relative;
+  overflow: hidden;
+}
+.team .team-card__img-wrap .team-card__img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  -o-object-position: center 10%;
+     object-position: center 10%;
+  filter: grayscale(100%);
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+.team .team-card__info {
+  padding: 30px;
+  background: rgb(255, 255, 255);
+  flex-grow: 1;
+}
+.team .team-card__info .team-card__name {
+  font-family: "Syne", sans-serif;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: rgb(26, 26, 27);
+  text-transform: uppercase;
+  margin-bottom: 5px;
+}
+.team .team-card__info .team-card__role {
+  font-family: "Inter", sans-serif;
+  color: rgb(165, 75, 36);
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 15px;
+  display: block;
+}
+.team .team-card__info .team-card__bio {
+  font-family: "Inter", sans-serif;
+  font-size: 0.95rem;
+  color: #444;
+  line-height: 1.6;
+}
+
+.about__layout {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 80px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start;
+}
+.about__image-col {
+  position: sticky;
+  top: 120px;
+}
+.about__image-col .about__img {
+  width: 100%;
+  filter: grayscale(100%);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s cubic-bezier(0.25, 0.1, 0.25, 1);
+}
+.about__image-col .about__caption {
+  font-family: "Inter", sans-serif;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-top: 15px;
+  color: rgb(136, 136, 136);
+}
+.about__content-col {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+.about__content-col .about-card__title {
+  font-family: "Syne", sans-serif;
+  font-size: 1.2rem;
+  text-transform: uppercase;
+  color: rgb(165, 75, 36);
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.about__content-col .about-card__title::before {
+  content: "";
+  width: 40px;
+  height: 1px;
+  background-color: rgb(165, 75, 36);
+}
+.about__content-col .about-card__body p {
+  font-family: "Inter", sans-serif;
+  font-size: 1.15rem;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.85);
+}/*# sourceMappingURL=historia.css.map */

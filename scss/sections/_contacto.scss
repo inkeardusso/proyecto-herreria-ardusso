@@ -1,0 +1,140 @@
+/* ====================================================
+   ARCHIVO: _contacto.scss
+   UBICACIÓN: scss/sections/
+   PROPÓSITO: Página de contacto profesional (Minimalista)
+   ==================================================== */
+
+.contacto-section {
+    padding: 8rem 2rem;
+    background-color: $brick-background;
+    display: flex;
+    justify-content: center;
+
+    .contacto-wrapper {
+        display: grid;
+        grid-template-columns: 1fr 1.2fr;
+        gap: 100px;
+        max-width: 1200px;
+        width: 100%;
+
+        // Columna de Información (Lado Izquierdo)
+        .contacto-info {
+            &__subtitle {
+            color: $rust-accent; 
+            text-transform: uppercase;
+            font-family: $font-main, sans-serif;
+            font-size: 0.8rem;
+            margin-bottom: 1rem;
+            margin-top: 1rem;
+            letter-spacing: 3px;
+            display: block;
+            margin-bottom: 1rem;
+            }
+
+            &__title {
+                font-family: $font-accent;
+                font-weight: 800;
+                line-height: 1;
+                color: $off-white;
+                text-transform: uppercase;
+                line-height: 0.9;
+                letter-spacing: -2px;
+                font-size: clamp(2.5rem, 6vw, 4rem);
+                margin-bottom: 3rem;
+                
+            }
+
+            .info-item {
+                margin-bottom: 2rem;
+                
+                h4 {
+
+
+                    font-family: $font-accent;
+                    font-size: 1.2rem;
+                    color: $grey-mid;
+                    text-transform: uppercase;
+                    margin-bottom: 0.5rem;
+                    transition: color 0.3s ease;
+
+                }
+                
+                p, a {
+                    font-size: 1.2rem;
+                    color: $off-white;
+                    @include transition-smooth;
+
+                    &:hover {
+                        color: $rust-accent;
+                    }
+                }
+            }
+        }
+
+        // Columna del Formulario (Lado Derecho)
+        .contacto-form {
+            display: flex;
+            flex-direction: column;
+            gap: 2rem;
+
+            &__field {
+                position: relative;
+
+                input, textarea {
+                    width: 100%;
+                    background: transparent;
+                    border: none;
+                    border-bottom: 1px solid $apple-divider;
+                    padding: 1rem 0;
+                    color: $off-white;
+                    font-family: $font-main;
+                    font-size: 1rem;
+                    @include transition-smooth;
+
+                    &:focus {
+                        outline: none;
+                        border-bottom-color: $rust-accent;
+                    }
+
+                    &::placeholder {
+                        color: $grey-mid;
+                        text-transform: uppercase;
+                        font-size: 0.7rem;
+                    }
+                }
+
+                textarea {
+                    min-height: 100px;
+                }
+            }
+
+            .btn-send {
+                align-self: flex-start;
+                background: transparent;
+                border: 1px solid $off-white;
+                color: $off-white;
+                padding: 1rem 3rem;
+                font-family: $font-industrial;
+                font-size: 1.2rem;
+                text-transform: uppercase;
+                cursor: pointer;
+                overflow: hidden;
+                position: relative;
+                @include transition-smooth;
+
+                &:hover {
+                    background: $off-white;
+                    color: $iron-black;
+                }
+            }
+        }
+    }
+}
+
+// Responsive básico para contacto
+@media (max-width: 992px) {
+    .contacto-section .contacto-wrapper {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+}

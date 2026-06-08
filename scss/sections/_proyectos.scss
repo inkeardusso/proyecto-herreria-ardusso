@@ -1,0 +1,190 @@
+/* ====================================================\
+   ARCHIVO: _proyectos.scss
+   PROPÓSITO: Galería de Proyectos corregida (Doble guion bajo)
+   ==================================================== */
+
+#proyectos {
+    background-color: $brick-background; 
+    padding: 80px 0; 
+    @include transition-smooth;
+
+    // Contenedor de los títulos
+    .section-header {
+        padding-top: 0 ;
+        margin-bottom: 40px;
+        text-align: left;
+        padding-left: 5%;
+
+        .section-label {
+            color: rgba(rgba($rust-accent, 0.8), 0.8); 
+            font-family: $font-main;
+            text-transform: uppercase;
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            font-weight: 500;
+        }
+
+        .portfolio__heading { 
+            font-family: $font-accent;
+            font-size: 3.5rem ;
+            font-weight: 500;
+            color: $off-white;
+            text-transform: uppercase;
+            line-height: 0.9;
+            letter-spacing: -2px;
+            margin: 0;
+            margin-top: 0.5rem;
+        }
+    }
+
+    // Contenedor principal
+    .projects-viewport {
+        position: relative;
+        max-width: 1400px; 
+        margin: 0 auto;
+        padding: 0 60px; 
+        @include flex-center(row, center, center);
+
+        .projects-container {
+            overflow: hidden;
+            width: 100%;
+            display: block;
+        }
+    }
+
+    // El riel móvil
+    .projects-track {
+        display: flex ;
+        gap: 25px ;
+        width: max-content ;
+        transform: translateX(0);
+        transition: transform 0.5s cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    // CONTENEDOR PRINCIPAL DE LA CARD
+    .project-card {
+        position: relative;
+        border-radius: 20px;
+        overflow: hidden;
+        min-width: 350px ;
+        height: 520px ; 
+        background-color: $off-white;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid $iron-black;
+        @include transition-smooth;
+
+        &:hover {
+            transform: translateY(-8px);
+            border-color: rgba($off-white, 0.8); 
+            box-shadow: 0 20px 40px $apple-divider;
+
+            .project-card__img-wrap { 
+                transform: scale(1.03);
+                filter: grayscale(0%) contrast(1); 
+            }
+        }
+
+        // Imagen 
+        .project-card__img-wrap {
+            width: 100%;
+            height: 320px ; 
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: block;
+            filter: grayscale(50%) contrast(1.15); 
+            @include transition-smooth;
+        }
+
+        // Info 
+        .project-card__info {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start; 
+            padding: 25px;
+            background-color: $off-white;
+            flex-grow: 1;
+            justify-content: space-between; 
+        }
+
+        // Título 
+        .project-card__title {
+            font-family: $font-accent;
+            font: size 2rem;
+            font-weight: 700;
+            color: $iron-black;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        // Descripción
+        .project-card__desc {
+            font-family: $font-main;
+            font-size: 0.85rem;
+            color: $grey-mid;
+            margin-top: 0.5rem;
+            margin-bottom: 1.2rem;
+            font-weight: 400;
+            line-height: 1.4;
+        }
+    }
+
+    // BOTÓN VER MÁS
+    .btn-ver-mas {
+        background-color: $rust-accent ;
+        border: 1px solid rgba($rust-accent, 0.8) ; 
+        color: rgba($off-white, 0.8) ;
+        text-decoration: none ;
+        font-family: $font-main;
+        font-size: 0.8rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        border-radius: 980px;
+        padding: 10px 22px ;
+        display: inline-block ;
+        cursor: pointer;
+        @include transition-smooth;
+
+        &:hover {
+            background-color: rgba($off-white, 0.8) ; 
+            color: $rust-accent ; 
+            transform: scale(1.02);
+        }
+    }
+
+    // FLECHAS
+    .carousel__btn {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        z-index: 10;
+        background-color: rgba($iron-black, 0.8); 
+        color: $off-white;
+        border: 1px solid $apple-divider;
+        width: 50px;
+        height: 50px;
+        border-radius: 50%;
+        cursor: pointer;
+        font-size: 1.8rem;
+        @include flex-center(row, center, center);
+        @include transition-smooth;
+
+        &:hover {
+            background-color: $rust-accent;
+            border-color: $rust-accent;
+            color: $off-white;
+            transform: translateY(-50%) scale(1.1); 
+        }
+
+        &.carousel__btn--prev { 
+            left: 5px; 
+        }
+        
+        &.carousel__btn--next { 
+            right: 5px; 
+        }
+    }
+}
